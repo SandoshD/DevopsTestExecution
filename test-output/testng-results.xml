@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-25T15:45:20 IST" name="Default suite" finished-at="2025-10-25T15:46:01 IST" duration-ms="40521">
+    <groups>
+    </groups>
+    <test started-at="2025-10-25T15:45:20 IST" name="Default test" finished-at="2025-10-25T15:46:01 IST" duration-ms="40521">
+      <class name="devopsTest.BasicTest">
+        <test-method signature="testOne()[pri:0, instance:devopsTest.BasicTest@3d285d7e]" started-at="2025-10-25T15:45:20 IST" name="testOne" finished-at="2025-10-25T15:46:00 IST" duration-ms="40323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOne -->
+      </class> <!-- devopsTest.BasicTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
